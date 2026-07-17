@@ -25,6 +25,9 @@ export enum OutMessageType {
   // When the message type is reported in the `msg` field of the payload.
   //
 
+  /** Periodic device status report pushed autonomously by the device (no publish request needed) */
+  DEVICE_V2_STATUS_REPORT = 30,
+
   /** Version 2 device status report with enhanced device information */
   DEVICE_V2_STATUS = 40,
 

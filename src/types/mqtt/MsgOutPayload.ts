@@ -1,5 +1,6 @@
 import { DeviceStateChange } from './out/DeviceStateChange';
 import { DeviceV2Status } from './out/DeviceV2Status';
+import { DeviceV2StatusReport } from './out/DeviceV2StatusReport';
 
 /**
  * Union type representing all possible outgoing message-based MQTT payloads.
@@ -7,4 +8,4 @@ import { DeviceV2Status } from './out/DeviceV2Status';
  * This type encompasses payloads where the message type is specified in the `msg` field rather than the `MsgType`
  * field. Includes device status reports and state change notifications.
  */
-export type MsgOutPayload = DeviceV2Status | DeviceStateChange;
+export type MsgOutPayload = DeviceV2Status | DeviceV2StatusReport | DeviceStateChange;
